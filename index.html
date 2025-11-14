@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela Comparativa de Soluções</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --font-inter: 'Inter', sans-serif;
+        }
+        body {
+            font-family: var(--font-inter);
+            background-color: #f7f9fb;
+            padding: 2rem;
+        }
+        .icon-check {
+            color: #10B981;
+        }
+        .icon-x {
+            color: #EF4444;
+        }
+    </style>
+</head>
+<body>
+
+<div class="max-w-7xl mx-auto bg-white p-6 rounded-xl shadow-2xl">
+    <h1 class="text-3xl font-bold text-gray-800 mb-6 text-center">Análise Consolidada de Diferenciais Competitivos</h1>
+    <p class="text-center text-gray-500 mb-10">Comparação das funcionalidades estratégicas e de usabilidade entre as soluções.</p>
+
+    <div class="overflow-x-auto">
+        <table class="min-w-full divide-y divide-gray-200">
+            <thead class="bg-indigo-50">
+                <tr>
+                    <th class="px-3 py-3 text-left text-xs font-semibold text-gray-600 uppercase tracking-wider sticky left-0 bg-indigo-50 z-10 w-48">
+                        Funcionalidade Chave
+                    </th>
+                    <th class="px-6 py-3 text-center text-xs font-semibold text-indigo-700 uppercase tracking-wider border-l border-white">
+                        Sala Virtual Inteligente
+                    </th>
+                    <th class="px-6 py-3 text-center text-xs font-semibold text-gray-600 uppercase tracking-wider">
+                        Apps de Intervenção (Ex: CogniFit, Leska)
+                    </th>
+                    <th class="px-6 py-3 text-center text-xs font-semibold text-gray-600 uppercase tracking-wider">
+                        Plataformas de Lição (Ex: EdTool, LessonUp)
+                    </th>
+                </tr>
+            </thead>
+            <tbody class="bg-white divide-y divide-gray-100">
+
+                <script>
+                    function renderIcon(hasFeature) {
+                        return hasFeature
+                            ? '<span class="icon-check text-2xl font-bold">&#10003;</span>' // Checkmark
+                            : '<span class="icon-x text-2xl font-bold">&#10007;</span>'; // X
+                    }
+                </script>
+
+                <tr class="hover:bg-gray-50">
+                    <td class="px-3 py-4 whitespace-nowrap text-sm font-medium text-gray-900 sticky left-0 bg-white">
+                        Análise Comportamental/Emocional (IA)
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(true) }" x-html="render"></td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(false) }" x-html="render"></td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(false) }" x-html="render"></td>
+                </tr>
+                <tr class="hover:bg-gray-50">
+                    <td class="px-3 py-4 whitespace-nowrap text-sm font-medium text-gray-900 sticky left-0 bg-white">
+                        Automação de Roteiro/PEI Dinâmico
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(true) }" x-html="render"></td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(false) }" x-html="render"></td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(false) }" x-html="render"></td>
+                </tr>
+                <tr class="hover:bg-gray-50">
+                    <td class="px-3 py-4 whitespace-nowrap text-sm font-medium text-gray-900 sticky left-0 bg-white">
+                        Gamificação Adaptativa (Alinhada ao PEI)
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(true) }" x-html="render"></td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(false) }" x-html="render"></td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(true) }" x-html="render"></td>
+                </tr>
+                <tr class="hover:bg-gray-50">
+                    <td class="px-3 py-4 whitespace-nowrap text-sm font-medium text-gray-900 sticky left-0 bg-white">
+                        Chat Seguro com IA Tutora (Aluno)
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(true) }" x-html="render"></td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(false) }" x-html="render"></td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(false) }" x-html="render"></td>
+                </tr>
+                
+                <tr class="bg-gray-100">
+                    <td colspan="4" class="px-3 py-2 text-xs font-bold text-gray-700 uppercase tracking-wider text-center">
+                        Suporte e Gestão
+                    </td>
+                </tr>
+                <tr class="hover:bg-gray-50">
+                    <td class="px-3 py-4 whitespace-nowrap text-sm font-medium text-gray-900 sticky left-0 bg-white">
+                        Integração Completa (Conferência + Relatórios)
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(true) }" x-html="render"></td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(false) }" x-html="render"></td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(true) }" x-html="render"></td>
+                </tr>
+                <tr class="hover:bg-gray-50">
+                    <td class="px-3 py-4 whitespace-nowrap text-sm font-medium text-gray-900 sticky left-0 bg-white">
+                        Dashboards com Gráficos de Evolução
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(true) }" x-html="render"></td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(true) }" x-html="render"></td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(true) }" x-html="render"></td>
+                </tr>
+                
+                <tr class="bg-gray-100">
+                    <td colspan="4" class="px-3 py-2 text-xs font-bold text-gray-700 uppercase tracking-wider text-center">
+                        Usabilidade e Mercado
+                    </td>
+                </tr>
+                <tr class="hover:bg-gray-50">
+                    <td class="px-3 py-4 whitespace-nowrap text-sm font-medium text-gray-900 sticky left-0 bg-white">
+                        Consistência e Clareza de Avisos de Erro
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(true) }" x-html="render"></td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(false) }" x-html="render"></td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(true) }" x-html="render"></td>
+                </tr>
+                <tr class="hover:bg-gray-50">
+                    <td class="px-3 py-4 whitespace-nowrap text-sm font-medium text-gray-900 sticky left-0 bg-white">
+                        Microinterações e Fluxo Intuitivo
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(true) }" x-html="render"></td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(false) }" x-html="render"></td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(true) }" x-html="render"></td>
+                </tr>
+                <tr class="hover:bg-gray-50">
+                    <td class="px-3 py-4 whitespace-nowrap text-sm font-medium text-gray-900 sticky left-0 bg-white">
+                        Foco Geográfico: Português/Brasil
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(true) }" x-html="render"></td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(false) }" x-html="render"></td>
+                    <td class="px-6 py-4 whitespace-nowrap text-center" x-data="{ render: renderIcon(false) }" x-html="render"></td>
+                </tr>
+
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</body>
+</html>
